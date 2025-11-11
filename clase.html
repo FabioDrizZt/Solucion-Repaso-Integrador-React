@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Detalles de la Clase - Birra y Bíceps</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/clase.js"></script>
+    <script defer src="./js/login.js"></script>
+  </head>
+  <body class="quilmes-background">
+    <header>
+      <div class="brand-container">
+        <h1 class="logo-title">🍺💪 BIRRA Y BÍCEPS</h1>
+        <p class="slogan">Porque la vida es equilibrio.</p>
+      </div>
+      <div class="login-container">
+        <form id="loginForm" style="display: none">
+          <input type="text" id="username" placeholder="Usuario" required />
+          <input
+            type="password"
+            id="password"
+            placeholder="Contraseña"
+            required
+          />
+          <button type="submit" class="btn-quilmes">Ingresar</button>
+        </form>
+        <div id="userInfo" style="display: none">
+          <span id="userNameDisplay"></span>
+          <button id="logoutBtn" class="btn-quilmes-secondary">Cerrar sesión</button>
+        </div>
+      </div>
+    </header>
+    <main class="clase-page-container">
+      <a href="index.html" class="back-btn">← Volver al catálogo</a>
+      <div class="clase-details"></div>
+    </main>
+    <footer>
+      <p>🍺 Birra y Bíceps © 2024 - Gimnasio con Actitud | Bebe con Responsabilidad 🏋️</p>
+    </footer>
+  </body>
+</html>
+
